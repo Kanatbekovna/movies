@@ -1,0 +1,119 @@
+.Header {
+	background: rgba(20, 20, 22, 0.85);
+	backdrop-filter: blur(10px);
+	position: sticky;
+	top: 0;
+	z-index: 100;
+	padding: 16px 0;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+
+	.inner {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 20px;
+	}
+
+	.logo {
+		display: flex;
+		align-items: center;
+		gap: 10px;
+
+		h1 {
+			font-size: 20px;
+			font-weight: 600;
+			color: #fff;
+
+			span {
+				color: #00bfff;
+			}
+		}
+	}
+
+	.nav {
+		display: flex;
+		gap: 2rem;
+
+		a {
+			color: #e8e8e8;
+			font-weight: 500;
+			font-size: 16px;
+			transition: color 0.2s ease;
+
+			&:hover {
+				color: #00bfff;
+			}
+		}
+	}
+
+	.actions {
+		display: flex;
+		align-items: center;
+		gap: 1rem;
+
+		.searchBox {
+			display: flex;
+			align-items: center;
+			gap: 6px;
+			padding: 6px 10px;
+			border-radius: 8px;
+			background: rgba(255, 255, 255, 0.08);
+			transition: all 0.2s ease;
+
+			svg {
+				color: #ccc;
+			}
+
+			input {
+				background: transparent;
+				border: none;
+				outline: none;
+				color: #fff;
+				font-size: 14px;
+				width: 140px;
+				transition: width 0.3s ease;
+
+				&::placeholder {
+					color: #999;
+				}
+
+				&:focus {
+					width: 200px;
+				}
+			}
+
+			&:focus-within {
+				background: rgba(255, 255, 255, 0.15);
+			}
+		}
+
+		.login {
+			padding: 8px 16px;
+			border-radius: 8px;
+			background: #00bfff;
+			color: #fff;
+			font-weight: 500;
+			border: none;
+			cursor: pointer;
+			transition: all 0.2s ease;
+
+			&:hover {
+				background: #0095cc;
+			}
+		}
+	}
+
+	@media (max-width: 768px) {
+		.nav {
+			display: none;
+		}
+
+		.searchBox input {
+			width: 100px;
+
+			&:focus {
+				width: 140px;
+			}
+		}
+	}
+}
