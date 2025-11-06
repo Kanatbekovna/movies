@@ -2,4 +2,63 @@
     display: flex;
     flex-wrap: wrap;
     gap: 50px;
+    position: relative;
+	button {
+		font-size: 32px;
+	}
+	.btn-prev {
+		position: absolute;
+		z-index: 100;
+		left: 15px;
+		top: 34%;
+	}
+	.btn-next {
+		position: absolute;
+		z-index: 100;
+		right: 15px;
+		top: 34%;
+	}
+}
+.header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-bottom: 20px;
+
+	h2 {
+		color: #fff;
+		font-size: 28px;
+		font-weight: 600;
+	}
+}
+
+.typeSwitcher { 
+	display: flex;
+
+	button {
+		background: transparent;
+		color: #ccc;
+		border: 1px solid #444;
+		padding: 8px 16px;
+		// border-radius: 10px;
+		cursor: pointer;
+		font-size: 14px;
+		font-weight: 500;
+		transition: all 0.25s ease;
+
+		&:hover {
+			color: #fff;
+			border-color: #4fc9ff;
+			transform: scale(1.05);
+		}
+	}
+
+	.active {
+		background: #4fc9ff;
+		color: #000;
+		border-color: #4fc9ff;
+		font-weight: 600;
+		box-shadow: 0 4px 8px rgba(79, 201, 255, 0.3);
+		transform: scale(1.05);
+	}
 }

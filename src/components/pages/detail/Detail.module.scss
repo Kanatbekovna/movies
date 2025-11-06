@@ -1,0 +1,70 @@
+.Detail {
+	.overlay {
+		background-size: 100% 120vh;
+		background-position: top;
+		background-repeat: no-repeat;
+		position: absolute;
+		z-index: -100;
+		background-color: #04152dbc;
+		box-shadow: rgba(4, 21, 45, 1) -50px 0px 700px 200px inset;
+	}
+	.content {
+		margin-bottom: 20px;
+		display: flex;
+		align-items: center;
+		gap: 80px;
+		padding-left: 40px;
+		
+		.poster {
+			img {
+				border-radius: 10px;
+			}
+		}
+		.data {
+			display: flex;
+			flex-direction: column;
+			gap: 10px;
+			.genres {
+				display: flex;
+				align-items: center;
+				gap: 10px;
+				button {
+					padding: 10px 20px;
+					border: 2px solid violet;
+					border-radius: 10px;
+					&:focus {
+						background: white;
+						color: violet;
+					}
+				}
+			}
+		}
+	}
+	.actors {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+	.similar {
+		position: relative;
+	button {
+		font-size: 32px;
+	}
+	.btn-prev {
+		position: absolute;
+		z-index: 100;
+		left: 15px;
+		top: 34%;
+	}
+	.btn-next {
+		position: absolute;
+		z-index: 100;
+		right: 15px;
+		top: 34%;
+	}
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: 20px;
+	}
+}

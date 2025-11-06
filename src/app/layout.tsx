@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { Oswald } from 'next/font/google'
 import './globals.css'
+import 'swiper/css';
 import LayoutSite from '../components/layout/LayoutSite'
 
 const oswald = Oswald({

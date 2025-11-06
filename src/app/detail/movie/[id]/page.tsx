@@ -1,11 +1,11 @@
-import Detail from "@/src/components/pages/Detail";
+import Detail from '@/src/components/pages/detail/Detail'
 
 const page = () => {
-    return (
-        <div>
-            <Detail/>
-        </div>
-    );
-};
+	return (
+		<div>
+			<Detail />
+		</div>
+	)
+}
 
-export default page;
+export default page

@@ -1,9 +1,9 @@
-import Shows from "@/src/components/pages/Shows";
+import Tv from "@/src/components/pages/Tv";
 
 const page = () => {
     return (
         <div>
-            <Shows/>
+            <Tv/>
         </div>
     );
 };
