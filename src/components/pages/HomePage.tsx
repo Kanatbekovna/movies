@@ -1,15 +1,17 @@
-import Popular from "./Popular";
-import TopReted from "./TopReted";
-import Trending from "./Trending";
+import Popular from './Popular'
+import TopReted from './TopReted'
+import Trending from './Trending'
+import Welcome from './Welcome'
 
 const HomePage = () => {
-    return (
-        <>
-            <Trending/>
-            <Popular/>
-            <TopReted/>
-        </>
-    );
-};
+	return (
+		<>
+			<Welcome />
+			<Trending />
+			<Popular />
+			<TopReted />
+		</>
+	)
+}
 
-export default HomePage;
+export default HomePage

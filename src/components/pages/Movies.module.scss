@@ -1,5 +1,50 @@
-.content{
-    display: flex;
-    flex-wrap: wrap;
-    gap: 50px;
+.Movies {
+	padding: 40px 0;
+	color: #fff;
+
+	.container {
+		max-width: 1400px;
+		margin: 0 auto;
+		padding: 0 20px;
+
+		.filter {
+			display: flex;
+			align-items: center;
+			gap: 30px;
+			margin-bottom: 40px;
+
+			select {
+				padding: 10px 15px;
+				background-color: rgba(255, 255, 255, 0.05);
+				color: #fff;
+				border: 1px solid rgba(255, 255, 255, 0.15);
+				border-radius: 8px;
+				outline: none;
+				cursor: pointer;
+				transition: all 0.2s ease;
+
+				&:hover {
+					background-color: rgba(255, 255, 255, 0.1);
+					border-color: rgba(255, 255, 255, 0.25);
+				}
+
+				&:focus {
+					border-color: #00bcd4;
+					box-shadow: 0 0 0 3px rgba(0, 188, 212, 0.3);
+				}
+
+				option {
+					background: #1c1c1c;
+					color: #fff;
+				}
+			}
+		}
+	}
+
+	.content {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 40px;
+		justify-content: center;
+	}
 }

@@ -2,17 +2,10 @@ import { FC } from 'react'
 import scss from './Style.module.scss'
 import Image from 'next/image'
 import Link from 'next/link'
+import { IType } from '@/src/constants/Typer'
 
-interface MovieCardProps {
-	id: number
-	title?: string
-	name?: string
-	poster_path?: string
-	vote_average?: number
-	type?: 'movie' | 'tv'
-}
 
-const MovieCard: FC<MovieCardProps> = ({
+const MovieCard: FC<IType> = ({
 	id,
 	title,
 	poster_path,
@@ -27,7 +20,7 @@ const MovieCard: FC<MovieCardProps> = ({
 	return (
 		<div className={scss.card}>
 			<div className={scss.posterWrapper}>
-				<Link href={`/detail/${type}/${id}`}>
+  				<Link href={`/detail/${type}/${id}`}>
 					<Image
 						src={displayPoster}
 						alt={displayTitle}
